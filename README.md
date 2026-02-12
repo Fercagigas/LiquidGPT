@@ -1,4 +1,4 @@
-# 🧠 LiquidGPT
+# LiquidGPT
 
 **Integración de Redes Neuronales Líquidas con GPT**
 
@@ -8,7 +8,7 @@
 
 LiquidGPT es un framework que combina la arquitectura Transformer de GPT con capas neuronales líquidas (LTC/CfC) para crear modelos híbridos con capacidades de procesamiento temporal mejoradas.
 
-## 🌟 Características
+## Características
 
 - **Múltiples modos de integración**: REPLACE_FFN, PARALLEL_FFN, POST_ATTENTION, POST_BLOCK, FINAL_ONLY
 - **Soporte para CfC y LTC**: Closed-form Continuous-time y Liquid Time-Constant
@@ -17,7 +17,7 @@ LiquidGPT es un framework que combina la arquitectura Transformer de GPT con cap
 - **Compatible con Hugging Face**: Carga modelos GPT-2 preentrenados
 - **Script E2E incluido**: Ejemplo completo de entrenamiento listo para usar
 
-## 📦 Instalación
+## Instalación
 
 ### Opción 1: Instalación como paquete (recomendado)
 
@@ -33,7 +33,7 @@ pip install -e .
 pip install torch transformers ncps numpy tqdm
 ```
 
-## 🚀 Inicio Rápido
+## Inicio Rápido
 
 ### Demo rápida
 
@@ -71,7 +71,7 @@ print(f"Total: {params['total']:,}")
 print(f"Liquid layers: {params['liquid_layers']:,}")
 ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 LiquidGPT/
@@ -93,7 +93,7 @@ LiquidGPT/
 └── README.md
 ```
 
-## 🔧 Modos de Integración
+## Modos de Integración
 
 | Modo | Descripción | Uso recomendado |
 |------|-------------|-----------------|
@@ -103,7 +103,7 @@ LiquidGPT/
 | `POST_BLOCK` | Después de cada bloque transformer | Máxima expresividad |
 | `FINAL_ONLY` | Una capa al final del modelo | Mínimo overhead |
 
-## 📊 Entrenamiento
+## Entrenamiento
 
 ### Con el script de ejemplo
 
@@ -144,7 +144,7 @@ trainer = LiquidGPTTrainer(
 results = trainer.train()
 ```
 
-## 🧪 Opciones del CLI
+## Opciones del CLI
 
 ```
 python examples/train_liquid_gpt.py --help
@@ -162,14 +162,14 @@ Opciones:
   --verbose, -v         Mostrar más información
 ```
 
-## 📚 Referencias
+## Referencias
 
 - [Neural Circuit Policies (NCP)](https://github.com/mlech26l/ncps)
 - [Liquid Time-constant Networks](https://arxiv.org/abs/2006.04439)
 - [Closed-form Continuous-time Neural Networks](https://arxiv.org/abs/2106.13898)
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 
-## 🤝 Contribuir
+## Contribuir
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -179,6 +179,6 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
 5. Abre un Pull Request
 
-## 📄 Licencia
+## Licencia
 
 MIT License - ver [LICENSE](LICENSE) para más detalles.
